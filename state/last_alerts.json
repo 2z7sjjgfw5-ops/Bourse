@@ -2,7 +2,7 @@
   "ACA.PA": {
     "armed": true,
     "date": "2026-11-12",
-    "last_score": 3.7827672359445357
+    "last_score": 4.716939873823545
   },
   "AI.PA": {
     "armed": true,
@@ -10,18 +10,18 @@
   },
   "AIR.PA": {
     "armed": true,
-    "last_score": 0.0
+    "last_score": 3.5121157472089055
   },
   "BN.PA": {
     "armed": true,
     "date": "2026-09-16",
-    "last_score": 1.6858735138979561,
+    "last_score": 0.0,
     "score": 5.2930329505790095
   },
   "BNP.PA": {
     "armed": true,
     "date": "2026-11-18",
-    "last_score": 1.6330277900017414
+    "last_score": 2.5722803344887333
   },
   "CA.PA": {
     "armed": false,
@@ -30,38 +30,38 @@
   },
   "CAP.PA": {
     "armed": true,
-    "last_score": 0.5849707828811458
+    "last_score": 1.528585723205744
   },
   "CS.PA": {
     "armed": true,
-    "last_score": 0.01164060254711563
+    "last_score": 0.0
   },
   "DG.PA": {
-    "armed": true,
-    "date": "2026-11-06",
-    "last_score": 4.578935228628649
+    "armed": false,
+    "date": "2026-12-04",
+    "last_score": 5.602033257954729
   },
   "DSY.PA": {
     "armed": true,
-    "last_score": 1.4834940734421354
+    "last_score": 2.0364368058208253
   },
   "EDEN.PA": {
     "armed": true,
-    "last_score": 2.6889623620044447
+    "last_score": 2.114820883203916
   },
   "EL.PA": {
     "armed": true,
-    "last_score": 3.0863740460152704
+    "last_score": 1.0769023082645173
   },
   "EN.PA": {
     "armed": true,
     "date": "2026-10-30",
-    "last_score": 1.84177322504958
+    "last_score": 2.8687829626743095
   },
   "ENGI.PA": {
     "armed": true,
     "date": "2026-09-28",
-    "last_score": 4.564653289320352,
+    "last_score": 4.924609304870389,
     "score": 5.249988325358473
   },
   "ERF.PA": {
@@ -71,36 +71,36 @@
   "GLE.PA": {
     "armed": true,
     "date": "2026-11-10",
-    "last_score": 4.9481831263034355
+    "last_score": 4.976300333943222
   },
   "HO.PA": {
     "armed": true,
     "date": "2026-10-08",
-    "last_score": 3.875416247845506,
+    "last_score": 2.5,
     "score": 5.3
   },
   "KER.PA": {
     "armed": true,
-    "last_score": 3.330288933280339
+    "last_score": 4.636618767783609
   },
   "LR.PA": {
     "armed": true,
     "date": "2026-10-06",
-    "last_score": 2.4154364498610588,
+    "last_score": 4.969119168149091,
     "score": 6.0
   },
   "MC.PA": {
     "armed": true,
-    "last_score": 0.33806088284032476
+    "last_score": 0.6087537496807622
   },
   "ML.PA": {
     "armed": true,
     "date": "2026-11-10",
-    "last_score": 1.4494092723032501
+    "last_score": 2.191140383977821
   },
   "MT.AS": {
     "armed": true,
-    "last_score": 3.006223018065787
+    "last_score": 3.1003412643010124
   },
   "OR.PA": {
     "armed": true,
@@ -113,79 +113,79 @@
   },
   "PUB.PA": {
     "armed": true,
-    "last_score": 0.0
+    "last_score": 0.9335738060764673
   },
   "RI.PA": {
     "armed": true,
     "date": "2026-10-05",
-    "last_score": 0.35740391977833563,
+    "last_score": 0.33495458043857207,
     "score": 5.994773596379188
   },
   "RMS.PA": {
     "armed": true,
     "date": "2026-10-05",
-    "last_score": 1.9707031444392882,
+    "last_score": 4.817967247352059,
     "score": 5.5767346263143995
   },
   "RNO.PA": {
     "armed": true,
     "date": "2026-11-11",
-    "last_score": 2.75881843348745
+    "last_score": 1.5353147785914758
   },
   "SAF.PA": {
     "armed": true,
-    "last_score": 3.3981610265653477
+    "last_score": 2.5
   },
   "SAN.PA": {
     "armed": true,
-    "last_score": 0.0
+    "last_score": 2.5
   },
   "SGO.PA": {
     "armed": true,
     "date": "2026-11-10",
-    "last_score": 2.689438557469269
+    "last_score": 0.9742046039651759
   },
   "STLAP.PA": {
     "armed": true,
     "date": "2026-09-14",
-    "last_score": 3.31482868662544,
+    "last_score": 2.3636718544906232,
     "score": 6.1630941285177885
   },
   "STMPA.PA": {
     "armed": true,
     "date": "2026-09-17",
-    "last_score": 2.9397772290132202,
+    "last_score": 4.662288104786991,
     "score": 6.144822028898831
   },
   "SU.PA": {
     "armed": true,
     "date": "2026-10-08",
-    "last_score": 2.3140400775020753,
+    "last_score": 4.513546852558735,
     "score": 5.176424689099706
   },
   "TEP.PA": {
     "armed": true,
     "date": "2026-09-11",
-    "last_score": 4.909941178788281,
+    "last_score": 2.5586583590234393,
     "score": 2
   },
   "TTE.PA": {
     "armed": true,
-    "last_score": 1.7655367084228333
+    "last_score": 2.2979103195595965
   },
   "URW.PA": {
     "armed": true,
     "date": "2026-11-03",
-    "last_score": 2.791840945304125
+    "last_score": 3.565132965779351
   },
   "VIE.PA": {
     "armed": true,
     "date": "2026-10-01",
-    "last_score": 2.0623619354785303,
+    "last_score": 2.377838166226799,
     "score": 5.471879949933929
   },
   "WLN.PA": {
     "armed": true,
-    "last_score": 2.7091814213711745
+    "last_score": 3.8776253906426597
   }
 }
